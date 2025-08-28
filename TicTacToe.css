@@ -1,0 +1,212 @@
+body{
+    text-align: center;
+    height: 100%;
+    color: white;
+    background: linear-gradient(45deg, black, rgb(45, 45, 48));
+}
+
+.main{
+    height: 400px;
+    width: 400px;
+    border: 4px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    border-color: aliceblue;
+    border-radius: 10%;
+    border-color: #63aac0 #819ff9 #d95980 #f99b45;
+    box-shadow: 2px 4px 10px #63aac0;
+    animation: rotating  2.5s ease-in infinite 0s ;
+}
+.smbox{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 4.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: rgba(137, 43, 226, 0.55);
+    font-size: 25px;
+    border-radius: 25%;
+    
+}
+.lineone{
+    display: flex;
+    justify-content: space-evenly;
+}
+.linetwo{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.linethree{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.PlayerName{
+    color: rgb(248, 232, 210);
+    font-size: 25px;
+}
+
+.Hoverx{
+    color: #2155f0;
+    font-size: 40px;
+    opacity: 0.4;
+    
+}
+
+.Hovero {
+    color: #d821f0;
+    font-size: 40px;
+    opacity: 0.4;   
+}
+.Optionx{
+    color: #2155f0;
+    font-size: 40px;
+    opacity: 1;
+    
+}
+.Optiono{
+    color: #d821f0;
+    text-size-adjust: 40px;
+    opacity: 1;
+}
+
+.smbox:hover{
+    box-shadow: 0px 1.5px 10px violet;
+    background-color: #000000;
+}
+
+
+.GuideColor{
+    color:#e21515c6;
+    font-size: 20px;
+}
+
+
+@keyframes rotating{
+    0%{
+        border-color:  #63aac0 #819ff9 #d95980 #f99b45;
+    }
+    25%{
+        border-color:  #819ff9 #d95980 #f99b45 #63aac0;
+    }
+    50%{
+        border-color:  #d95980 #f99b45 #63aac0 #819ff9;
+
+    }
+    75%{
+        border-color:  #f99b45 #63aac0 #819ff9 #d95980;
+
+    }
+    100%{
+        border-color:  #63aac0 #819ff9 #d95980 #f99b45;
+
+    }
+}
+ #ply1{
+    color: #2155f0;
+ }
+ #ply2{
+    color:#d821f0;
+ }
+ .ply1{
+    color: #2155f0;
+    font-size: 20px;
+ }
+ .ply2{
+    color:#d821f0;
+    font-size: 20px;
+ }
+ h1{
+    font-size: 45px;
+ }
+ .resetbtn{
+    height: 20px;
+    font-size: 10px;
+    margin-left: 2.5%;
+
+ }
+
+
+ #reset{
+    background-color:rgba(39, 37, 37, 0.85);
+    padding: 20px;
+    line-height: 0.5;
+    font-size: 20px;
+    border: 1px solid rgb(250, 0, 37);
+    border-radius: 8px;
+    color: #a0b7fd;
+
+ }
+#reset:hover{
+    box-shadow:  2px 2px 8px #ff4949;
+    background-color: black;
+    scale: 1.05;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    flex-direction:column;
+    align-items:end;
+}
+.copyright{
+    opacity: 0.5;
+    font-size: smaller;
+}
+.userinterface{
+    display: flex;
+    width: 100%;
+    align-items:flex-start;
+    justify-items: left;
+    height: fit-content;
+}
+.Scores{
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    margin-left: 3%;
+    width: 280px;
+    box-shadow:0 2px 10px #00f7ff ;
+    border-radius: 5%;
+}
+
+.game{
+    height: 408px;
+    width: auto;
+    padding: 25px;
+    margin-left: 10%;
+   
+}
+.scoreboard{
+    color: antiquewhite;
+}
+
+.tmatch{
+    color:#00f7ff; 
+    text-shadow: 0 2px 10px greenyellow;
+}
+
+/* .copyright:hover{
+    opacity: 1;
+} */
+.Foundername{
+    opacity: 0.6;
+}
+.Foundername:hover{
+    opacity: 1;
+}
+.TTT:hover{
+    color: darkgray;
+}
+.Scores:hover{
+    opacity: 0.8;
+}
+
+

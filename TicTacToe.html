@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="TicTacToe.css">
+</head>
+<body>
+    <h1 class="TTT">Tic Tac Toe Game</h1>
+    <p class="Instruct"> Click the box to start the Game</p>
+    <div class="color"><h3 class="PlayerName"></h3></div>
+     <p><span class="ply1"> Player 1 - X </span>  <br> <span class="ply2" > Player 2 - O</span></p>
+     <div class="userinterface">
+        <div class="Scores">
+            <h2 class="scoreboard">Score Board</h2>
+            <h3 class="tmatch">TOTAL MATCHES PLAYED - 0</h3><br> 
+            <h4 class="ply1" id="p1score">Player 1 Score - 0</h4>
+            <h4 class="ply2" id="p2score">Player 2 score - 0</h4>
+            <h3 class="tdraws">Total Draws - 0</h3>
+       </div>
+
+    
+     <div class="game">
+        <div class="main">
+
+            <div class="lineone">
+                <div class="smbox btn" type="button" id="1"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="2"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="3"><span class="Toxo"></span><h2></h2></div>
+            </div>
+            <div class="linetwo">
+                <div class="smbox btn" type="button" id="4"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="5"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="6"><span class="Toxo"></span><h2></h2></div>
+            </div>
+            <div class="linethree">
+                <div class="smbox btn" type="button" id="7"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="8"><span class="Toxo"></span><h2></h2></div>
+                <div class="smbox btn" type="button" id="9"><span class="Toxo"></span><h2></h2></div>
+            </div>
+            
+        </div>
+     </div>
+
+</div>
+    <br>
+
+    <div class="resetbtn"><button class="rebtn" id="reset" type="button"> Reset Game</button></div>
+    <br><br><br><br><br><br>
+     <div class="footer">
+        <h2 class="Foundername"><p class="copyright">Copyright © 2024</p> Founder M.Abhiram</h2>
+       
+    </div>
+    <script src="TicTacToe.js"></script>
+
+    
+</body>
+</html>
